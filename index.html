@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>گزارش مرکز تماس زودکس - مهر ۱۴۰۴</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: linear-gradient(135deg,#f7fbff,#e8f1ff); margin:0; padding:24px; color:#1f2937; }
+        .container { max-width: 1100px; margin: 0 auto; background:#fff; border:3px solid #3b82f6; border-radius:16px; padding:24px; box-shadow: 0 8px 24px rgba(0,0,0,0.08);}
+        h1 { margin-top:0; font-size: 28px; }
+        h2 { margin-top:28px; font-size: 22px; }
+        .grid { display:grid; grid-template-columns: repeat(2,1fr); gap:16px; }
+        .card { border:1px solid #e5e7eb; border-radius:14px; padding:16px; box-shadow: 0 2px 10px rgba(0,0,0,0.04);}
+        .kpis { display:grid; grid-template-columns: repeat(3,1fr); gap:12px; }
+        .kpi { background:#f9fafb; border:1px solid #eef2f7; border-radius:12px; padding:12px; text-align:center; }
+        table { width:100%; border-collapse: collapse; }
+        th, td { border-bottom: 1px solid #eee; padding: 8px 10px; text-align:center; }
+        th { background:#f3f4f6; }
+        .muted { color:#6b7280; font-size:12px; }
+        .section { margin-top: 28px; }
+        .highlights { display: grid; grid-template-columns: 1fr; gap: 8px; }
+        .highlight-item { background: #f9fafb; border:1px solid #eef2f7; border-radius:12px; padding:8px; text-align:center; font-size:14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>گزارش مرکز تماس زودکس - مهر ۱۴۰۴</h1>
+        <div class="muted">داده‌ها: «خدمات مشتریان» و «مجموعه‌ها» - بازهٔ ۳۰ روزه مهر ۱۴۰۴</div>
+        
+        <div class="section">
+            <h2>نکات برجسته ماه</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>مجموعه‌ها</h3>
+                    <div class="highlights">
+                        <div class="highlight-item">(9.53s در ۱۴۰۴-۰۷-۲۶) ASA: بهترین ⬆️ ℹ️</div>
+                        <div class="highlight-item">(28.25s در ۱۴۰۴-۰۷-۰۴) ASA: بدترین ⬇️ ⚠️</div>
+                        <div class="highlight-item">(88.47s در ۱۴۰۴-۰۷-۳۰) AHT: بهترین ⬇️ 🏆</div>
+                        <div class="highlight-item">(133.75s در ۱۴۰۴-۰۷-۲۸) AHT: بدترین ⬆️ 🧱</div>
+                        <div class="highlight-item">(91.76% در ۱۴۰۴-۰۷-۲۶) SLA: بهترین ⬆️ ⭐</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>خدمات مشتریان</h3>
+                    <div class="highlights">
+                        <div class="highlight-item">(11.47s در ۱۴۰۴-۰۷-۲۹) ASA: بهترین ⬆️ ℹ️</div>
+                        <div class="highlight-item">(62.84s در ۱۴۰۴-۰۷-۰۴) ASA: بدترین ⬇️ ⚠️</div>
+                        <div class="highlight-item">(50.72s در ۱۴۰۴-۰۷-۰۱) AHT: بهترین ⬇️ 🏆</div>
+                        <div class="highlight-item">(70.58s در ۱۴۰۴-۰۷-۲۲) AHT: بدترین ⬆️ 🧱</div>
+                        <div class="highlight-item">(90.34% در ۱۴۰۴-۰۷-۲۹) SLA: بهترین ⬆️ ⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>خلاصهٔ مدیریتی</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>خدمات مشتریان</h3>
+                    <div class="kpis">
+                        <div class="kpi"><div>مجموع تماس</div><strong>28,688</strong></div>
+                        <div class="kpi"><div>Answer Rate</div><strong>93.31٪</strong></div>
+                        <div class="kpi"><div>SLA ≤20s</div><strong>75.15٪</strong></div>
+                        <div class="kpi"><div>ASA</div><strong>22.68 ثانیه</strong></div>
+                        <div class="kpi"><div>AHT</div><strong>61.41 ثانیه</strong></div>
+                        <div class="kpi"><div>پاسخ/از دست رفته</div><strong>26,769 / 1,919</strong></div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>مجموعه‌ها</h3>
+                    <div class="kpis">
+                        <div class="kpi"><div>مجموع تماس</div><strong>3,936</strong></div>
+                        <div class="kpi"><div>Answer Rate</div><strong>94.82٪</strong></div>
+                        <div class="kpi"><div>SLA ≤20s</div><strong>78.83٪</strong></div>
+                        <div class="kpi"><div>ASA</div><strong>17.62 ثانیه</strong></div>
+                        <div class="kpi"><div>AHT</div><strong>110.57 ثانیه</strong></div>
+                        <div class="kpi"><div>پاسخ/از دست رفته</div><strong>3,732 / 204</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>به تفکیک شیفت</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>خدمات مشتریان</h3>
+                    <table>
+                        <thead>
+                            <tr> <th>شیفت</th><th>مجموع</th><th>پاسخ</th><th>از دست رفته</th><th>Answer Rate</th><th>SLA</th><th>ASA</th><th>AHT</th> </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Shift 1 (08-16)</td><td>11802</td><td>11192</td><td>610</td><td>94.83٪</td><td>79.66٪</td><td>18.92</td><td>61.68</td></tr>
+                            <tr><td>Shift 2 (16-24)</td><td>16886</td><td>15577</td><td>1309</td><td>92.25٪</td><td>71.91٪</td><td>25.38</td><td>61.22</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="card">
+                    <h3>مجموعه‌ها</h3>
+                    <table>
+                        <thead>
+                            <tr> <th>شیفت</th><th>مجموع</th><th>پاسخ</th><th>از دست رفته</th><th>Answer Rate</th><th>SLA</th><th>ASA</th><th>AHT</th> </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Shift 1 (08-16)</td><td>1585</td><td>1509</td><td>76</td><td>95.21٪</td><td>81.71٪</td><td>15.41</td><td>111.28</td></tr>
+                            <tr><td>Shift 2 (16-24)</td><td>2351</td><td>2223</td><td>128</td><td>94.56٪</td><td>76.88٪</td><td>19.11</td><td>110.08</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>ترند روزانه - خدمات مشتریان</h2>
+            <div class="card"><canvas id="custLine" style="height:320px;"></canvas></div>
+        </div>
+        <div class="section">
+            <h2>ترند روزانه - مجموعه‌ها</h2>
+            <div class="card"><canvas id="majLine" style="height:320px;"></canvas></div>
+        </div>
+        <div class="section">
+            <h2>جدول روزانه - خدمات مشتریان</h2>
+            <div class="card" style="overflow:auto; max-height:420px;">
+                <table>
+                    <thead>
+                        <tr><th>تاریخ</th><th>مجموع</th><th>پاسخ</th><th>از دست رفته</th><th>Answer Rate</th><th>SLA</th><th>ASA</th><th>AHT</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1404-07-01</td><td>1148</td><td>998</td><td>150</td><td>86.93٪</td><td>59.22٪</td><td>36.61</td><td>50.72</td></tr>
+                        <tr><td>1404-07-02</td><td>1076</td><td>968</td><td>108</td><td>89.96٪</td><td>69.73٪</td><td>26.00</td><td>67.56</td></tr>
+                        <tr><td>1404-07-03</td><td>1203</td><td>1026</td><td>177</td><td>85.29٪</td><td>57.6٪</td><td>38.53</td><td>59.67</td></tr>
+                        <tr><td>1404-07-04</td><td>1542</td><td>1207</td><td>335</td><td>78.27٪</td><td>44.49٪</td><td>62.84</td><td>63.33</td></tr>
+                        <tr><td>1404-07-05</td><td>968</td><td>876</td><td>92</td><td>90.5٪</td><td>62.9٪</td><td>29.64</td><td>62.46</td></tr>
+                        <tr><td>1404-07-06</td><td>850</td><td>788</td><td>62</td><td>92.71٪</td><td>73.1٪</td><td>23.04</td><td>65.53</td></tr>
+                        <tr><td>1404-07-07</td><td>957</td><td>911</td><td>46</td><td>95.19٪</td><td>72.34٪</td><td>21.48</td><td>56.78</td></tr>
+                        <tr><td>1404-07-08</td><td>764</td><td>736</td><td>28</td><td>96.34٪</td><td>82.74٪</td><td>15.15</td><td>60.18</td></tr>
+                        <tr><td>1404-07-09</td><td>1110</td><td>999</td><td>111</td><td>90.0٪</td><td>67.77٪</td><td>35.22</td><td>64.23</td></tr>
+                        <tr><td>1404-07-10</td><td>1328</td><td>1154</td><td>174</td><td>86.9٪</td><td>56.41٪</td><td>47.30</td><td>68.05</td></tr>
+                        <tr><td>1404-07-11</td><td>1607</td><td>1547</td><td>60</td><td>96.27٪</td><td>72.4٪</td><td>18.61</td><td>54.11</td></tr>
+                        <tr><td>1404-07-12</td><td>950</td><td>924</td><td>26</td><td>97.26٪</td><td>82.14٪</td><td>14.56</td><td>57.09</td></tr>
+                        <tr><td>1404-07-13</td><td>734</td><td>705</td><td>29</td><td>96.05٪</td><td>88.23٪</td><td>12.30</td><td>57.79</td></tr>
+                        <tr><td>1404-07-14</td><td>834</td><td>803</td><td>31</td><td>96.28٪</td><td>84.93٪</td><td>14.13</td><td>60.00</td></tr>
+                        <tr><td>1404-07-15</td><td>762</td><td>722</td><td>40</td><td>94.75٪</td><td>85.73٪</td><td>13.38</td><td>65.76</td></tr>
+                        <tr><td>1404-07-16</td><td>803</td><td>789</td><td>14</td><td>98.26٪</td><td>89.1٪</td><td>11.71</td><td>59.49</td></tr>
+                        <tr><td>1404-07-17</td><td>943</td><td>915</td><td>28</td><td>97.03٪</td><td>81.86٪</td><td>15.10</td><td>56.29</td></tr>
+                        <tr><td>1404-07-18</td><td>947</td><td>902</td><td>45</td><td>95.25٪</td><td>85.7٪</td><td>13.63</td><td>57.76</td></tr>
+                        <tr><td>1404-07-19</td><td>836</td><td>816</td><td>20</td><td>97.61٪</td><td>81.99٪</td><td>15.15</td><td>64.87</td></tr>
+                        <tr><td>1404-07-20</td><td>724</td><td>690</td><td>34</td><td>95.3٪</td><td>80.0٪</td><td>16.38</td><td>58.69</td></tr>
+                        <tr><td>1404-07-21</td><td>781</td><td>754</td><td>27</td><td>96.54٪</td><td>77.98٪</td><td>16.89</td><td>69.10</td></tr>
+                        <tr><td>1404-07-22</td><td>842</td><td>808</td><td>34</td><td>95.96٪</td><td>81.31٪</td><td>16.54</td><td>70.58</td></tr>
+                        <tr><td>1404-07-23</td><td>887</td><td>868</td><td>19</td><td>97.86٪</td><td>85.71٪</td><td>13.59</td><td>64.52</td></tr>
+                        <tr><td>1404-07-24</td><td>1165</td><td>1095</td><td>70</td><td>93.99٪</td><td>70.59٪</td><td>23.88</td><td>54.41</td></tr>
+                        <tr><td>1404-07-25</td><td>982</td><td>946</td><td>36</td><td>96.33٪</td><td>81.5٪</td><td>15.63</td><td>69.97</td></tr>
+                        <tr><td>1404-07-26</td><td>729</td><td>701</td><td>28</td><td>96.16٪</td><td>86.02٪</td><td>14.03</td><td>62.09</td></tr>
+                        <tr><td>1404-07-27</td><td>730</td><td>696</td><td>34</td><td>95.34٪</td><td>81.32٪</td><td>15.70</td><td>61.19</td></tr>
+                        <tr><td>1404-07-28</td><td>636</td><td>619</td><td>17</td><td>97.33٪</td><td>86.59٪</td><td>14.11</td><td>64.31</td></tr>
+                        <tr><td>1404-07-29</td><td>826</td><td>818</td><td>8</td><td>99.03٪</td><td>90.34٪</td><td>11.47</td><td>60.94</td></tr>
+                        <tr><td>1404-07-30</td><td>1024</td><td>988</td><td>36</td><td>96.48٪</td><td>78.34٪</td><td>16.92</td><td>62.43</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="section">
+            <h2>جدول روزانه - مجموعه‌ها</h2>
+            <div class="card" style="overflow:auto; max-height:420px;">
+                <table>
+                    <thead>
+                        <tr><th>تاریخ</th><th>مجموع</th><th>پاسخ</th><th>از دست رفته</th><th>Answer Rate</th><th>SLA</th><th>ASA</th><th>AHT</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1404-07-01</td><td>129</td><td>126</td><td>3</td><td>97.67٪</td><td>80.95٪</td><td>14.92</td><td>114.33</td></tr>
+                        <tr><td>1404-07-02</td><td>132</td><td>126</td><td>6</td><td>95.45٪</td><td>82.54٪</td><td>16.66</td><td>98.71</td></tr>
+                        <tr><td>1404-07-03</td><td>159</td><td>142</td><td>17</td><td>89.31٪</td><td>72.54٪</td><td>25.02</td><td>100.44</td></tr>
+                        <tr><td>1404-07-04</td><td>192</td><td>175</td><td>17</td><td>91.15٪</td><td>64.0٪</td><td>28.25</td><td>121.58</td></tr>
+                        <tr><td>1404-07-05</td><td>158</td><td>153</td><td>5</td><td>96.84٪</td><td>85.62٪</td><td>13.05</td><td>118.38</td></tr>
+                        <tr><td>1404-07-06</td><td>139</td><td>131</td><td>8</td><td>94.24٪</td><td>75.57٪</td><td>20.20</td><td>104.27</td></tr>
+                        <tr><td>1404-07-07</td><td>115</td><td>108</td><td>7</td><td>93.91٪</td><td>76.85٪</td><td>20.11</td><td>105.93</td></tr>
+                        <tr><td>1404-07-08</td><td>125</td><td>123</td><td>2</td><td>98.4٪</td><td>69.92٪</td><td>23.42</td><td>112.72</td></tr>
+                        <tr><td>1404-07-09</td><td>118</td><td>114</td><td>4</td><td>96.61٪</td><td>86.84٪</td><td>13.68</td><td>99.52</td></tr>
+                        <tr><td>1404-07-10</td><td>150</td><td>145</td><td>5</td><td>96.67٪</td><td>86.21٪</td><td>13.92</td><td>111.86</td></tr>
+                        <tr><td>1404-07-11</td><td>199</td><td>181</td><td>18</td><td>90.95٪</td><td>71.27٪</td><td>26.73</td><td>110.57</td></tr>
+                        <tr><td>1404-07-12</td><td>145</td><td>128</td><td>17</td><td>88.28٪</td><td>67.97٪</td><td>22.23</td><td>121.05</td></tr>
+                        <tr><td>1404-07-13</td><td>117</td><td>110</td><td>7</td><td>94.02٪</td><td>79.09٪</td><td>17.46</td><td>106.14</td></tr>
+                        <tr><td>1404-07-14</td><td>144</td><td>139</td><td>5</td><td>96.53٪</td><td>82.01٪</td><td>14.65</td><td>108.27</td></tr>
+                        <tr><td>1404-07-15</td><td>143</td><td>140</td><td>3</td><td>97.9٪</td><td>80.0٪</td><td>17.90</td><td>103.23</td></tr>
+                        <tr><td>1404-07-16</td><td>108</td><td>103</td><td>5</td><td>95.37٪</td><td>84.47٪</td><td>14.04</td><td>122.90</td></tr>
+                        <tr><td>1404-07-17</td><td>122</td><td>119</td><td>3</td><td>97.54٪</td><td>87.39٪</td><td>12.58</td><td>108.82</td></tr>
+                        <tr><td>1404-07-18</td><td>128</td><td>125</td><td>3</td><td>97.66٪</td><td>86.4٪</td><td>14.60</td><td>121.25</td></tr>
+                        <tr><td>1404-07-19</td><td>107</td><td>102</td><td>5</td><td>95.33٪</td><td>71.57٪</td><td>19.94</td><td>102.89</td></tr>
+                        <tr><td>1404-07-20</td><td>121</td><td>116</td><td>5</td><td>95.87٪</td><td>79.31٪</td><td>15.78</td><td>107.92</td></tr>
+                        <tr><td>1404-07-21</td><td>105</td><td>93</td><td>12</td><td>88.57٪</td><td>64.52٪</td><td>24.75</td><td>106.15</td></tr>
+                        <tr><td>1404-07-22</td><td>115</td><td>111</td><td>4</td><td>96.52٪</td><td>89.19٪</td><td>10.92</td><td>108.95</td></tr>
+                        <tr><td>1404-07-23</td><td>117</td><td>109</td><td>8</td><td>93.16٪</td><td>83.49٪</td><td>14.35</td><td>118.18</td></tr>
+                        <tr><td>1404-07-24</td><td>138</td><td>130</td><td>8</td><td>94.2٪</td><td>77.69٪</td><td>18.88</td><td>104.04</td></tr>
+                        <tr><td>1404-07-25</td><td>152</td><td>150</td><td>2</td><td>98.68٪</td><td>72.0٪</td><td>18.17</td><td>107.82</td></tr>
+                        <tr><td>1404-07-26</td><td>90</td><td>85</td><td>5</td><td>94.44٪</td><td>91.76٪</td><td>9.53</td><td>101.99</td></tr>
+                        <tr><td>1404-07-27</td><td>137</td><td>131</td><td>6</td><td>95.62٪</td><td>83.97٪</td><td>12.02</td><td>115.98</td></tr>
+                        <tr><td>1404-07-28</td><td>94</td><td>93</td><td>1</td><td>98.94٪</td><td>79.57٪</td><td>16.37</td><td>133.75</td></tr>
+                        <tr><td>1404-07-29</td><td>121</td><td>117</td><td>4</td><td>96.69٪</td><td>88.03٪</td><td>10.56</td><td>126.78</td></tr>
+                        <tr><td>1404-07-30</td><td>116</td><td>107</td><td>9</td><td>92.24٪</td><td>75.7٪</td><td>16.95</td><td>88.47</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script>
+        const custData = {"days": ["1404-07-01", "1404-07-02", "1404-07-03", "1404-07-04", "1404-07-05", "1404-07-06", "1404-07-07", "1404-07-08", "1404-07-09", "1404-07-10", "1404-07-11", "1404-07-12", "1404-07-13", "1404-07-14", "1404-07-15", "1404-07-16", "1404-07-17", "1404-07-18", "1404-07-19", "1404-07-20", "1404-07-21", "1404-07-22", "1404-07-23", "1404-07-24", "1404-07-25", "1404-07-26", "1404-07-27", "1404-07-28", "1404-07-29", "1404-07-30"], "answer_rate": [86.93, 89.96, 85.29, 78.27, 90.5, 92.71, 95.19, 96.34, 90.0, 86.9, 96.27, 97.26, 96.05, 96.28, 94.75, 98.26, 97.03, 95.25, 97.61, 95.3, 96.54, 95.96, 97.86, 93.99, 96.33, 96.16, 95.34, 97.33, 99.03, 96.48], "sla": [59.22, 69.73, 57.6, 44.49, 62.9, 73.1, 72.34, 82.74, 67.77, 56.41, 72.4, 82.14, 88.23, 84.93, 85.73, 89.1, 81.86, 85.7, 81.99, 80.0, 77.98, 81.31, 85.71, 70.59, 81.5, 86.02, 81.32, 86.59, 90.34, 78.34], "asa": [36.61, 26.0, 38.53, 62.84, 29.64, 23.04, 21.48, 15.15, 35.22, 47.3, 18.61, 14.56, 12.3, 14.13, 13.38, 11.71, 15.1, 13.63, 15.15, 16.38, 16.89, 16.54, 13.59, 23.88, 15.63, 14.03, 15.7, 14.11, 11.47, 16.92], "total_calls": [1148, 1076, 1203, 1542, 968, 850, 957, 764, 1110, 1328, 1607, 950, 734, 834, 762, 803, 943, 947, 836, 724, 781, 842, 887, 1165, 982, 729, 730, 636, 826, 1024]};
+        const majData = {"days": ["1404-07-01", "1404-07-02", "1404-07-03", "1404-07-04", "1404-07-05", "1404-07-06", "1404-07-07", "1404-07-08", "1404-07-09", "1404-07-10", "1404-07-11", "1404-07-12", "1404-07-13", "1404-07-14", "1404-07-15", "1404-07-16", "1404-07-17", "1404-07-18", "1404-07-19", "1404-07-20", "1404-07-21", "1404-07-22", "1404-07-23", "1404-07-24", "1404-07-25", "1404-07-26", "1404-07-27", "1404-07-28", "1404-07-29", "1404-07-30"], "answer_rate": [97.67, 95.45, 89.31, 91.15, 96.84, 94.24, 93.91, 98.4, 96.61, 96.67, 90.95, 88.28, 94.02, 96.53, 97.9, 95.37, 97.54, 97.66, 95.33, 95.87, 88.57, 96.52, 93.16, 94.2, 98.68, 94.44, 95.62, 98.94, 96.69, 92.24], "sla": [80.95, 82.54, 72.54, 64.0, 85.62, 75.57, 76.85, 69.92, 86.84, 86.21, 71.27, 67.97, 79.09, 82.01, 80.0, 84.47, 87.39, 86.4, 71.57, 79.31, 64.52, 89.19, 83.49, 77.69, 72.0, 91.76, 83.97, 79.57, 88.03, 75.7], "asa": [14.92, 16.66, 25.02, 28.25, 13.05, 20.2, 20.11, 23.42, 13.68, 13.92, 26.73, 22.23, 17.46, 14.65, 17.9, 14.04, 12.58, 14.6, 19.94, 15.78, 24.75, 10.92, 14.35, 18.88, 18.17, 9.53, 12.02, 16.37, 10.56, 16.95], "total_calls": [129, 132, 159, 192, 158, 139, 115, 125, 118, 150, 199, 145, 117, 144, 143, 108, 122, 128, 107, 121, 105, 115, 117, 138, 152, 90, 137, 94, 121, 116]};
+        function makeLineChart(ctxId, days, series1, series2, series3, label1, label2, label3) {
+            const ctx = document.getElementById(ctxId).getContext('2d');
+            return new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: days,
+                    datasets: [
+                        { label: label1, data: series1, fill: false },
+                        { label: label2, data: series2, fill: false },
+                        { label: label3, data: series3, fill: false }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: { legend: { position: 'top' } },
+                    elements: { point: { radius: 2 } },
+                    scales: { y: { beginAtZero: true } }
+                }
+            });
+        }
+        makeLineChart('custLine', custData.days, custData.answer_rate, custData.sla, custData.asa, 'Answer Rate', 'SLA ≤20s', 'ASA (sec)');
+        makeLineChart('majLine', majData.days, majData.answer_rate, majData.sla, majData.asa, 'Answer Rate', 'SLA ≤20s', 'ASA (sec)');
+    </script>
+</body>
+</html>
